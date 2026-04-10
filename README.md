@@ -1,3 +1,3 @@
 # Employee Management System
 
-Employee profiles added.
+Attendance module added.
