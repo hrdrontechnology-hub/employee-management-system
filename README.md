@@ -1,3 +1,3 @@
 # Employee Management System
 
-Attendance tracking module complete.
+Payroll and department management added.
