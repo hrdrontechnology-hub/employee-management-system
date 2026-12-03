@@ -1,3 +1,13 @@
 # Employee Management System
 
-Payroll and department management added.
+HR tool — React, Node.js, PostgreSQL.
+
+## Features
+- Employee profiles
+- Attendance tracking
+- Payroll
+- Department management
+- Reports
+
+## Stack
+React · Node.js · PostgreSQL
