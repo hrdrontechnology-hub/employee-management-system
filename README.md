@@ -1,3 +1,3 @@
 # Employee Management System
 
-Employee profiles and CRUD added.
+Attendance tracking module complete.
