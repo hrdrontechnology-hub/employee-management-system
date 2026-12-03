@@ -1,0 +1,3 @@
+CREATE TABLE IF NOT EXISTS employees (id SERIAL PRIMARY KEY, name VARCHAR(120) NOT NULL, email VARCHAR(180) UNIQUE NOT NULL, department VARCHAR(100), role VARCHAR(100), status VARCHAR(30) DEFAULT 'Active', joined_on DATE DEFAULT CURRENT_DATE);
+CREATE TABLE IF NOT EXISTS attendance (id SERIAL PRIMARY KEY, employee_id INTEGER REFERENCES employees(id) ON DELETE CASCADE, work_date DATE NOT NULL, status VARCHAR(30) NOT NULL, UNIQUE(employee_id,work_date));
+INSERT INTO employees(name,email,department,role) VALUES ('Mehul Goswami','mehul@example.com','Compliance','Compliance Team'),('Aarav Shah','aarav@example.com','Marketing','Marketing Executive'),('Riya Patel','riya@example.com','Sales','Sales Executive') ON CONFLICT(email) DO NOTHING;
