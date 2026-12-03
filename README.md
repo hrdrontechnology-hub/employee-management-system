@@ -1,3 +1,3 @@
 # Employee Management System
 
-Project bootstrapped.
+Employee profiles and CRUD added.
